@@ -1,1 +1,6 @@
-1,2,3,4,5
+def sum_digits(n):
+    return sum(int(digit) for digit in str(n))
+
+print(sum_digits(12345))
+
+    
