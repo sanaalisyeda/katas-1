@@ -1,11 +1,24 @@
 def are_ordered(numbers):
-    if len(numbers) == 0:
+    if not numbers:
         return False
     for i in range(len(numbers) - 1):
-        if numbers[i] > numbers[i+1]:
+        if numbers[i] < numbers[i+1]:
+          return True
+        else:
             return False
-        
-    return True
-print(are_ordered([1,2,5,8]))
-print(are_ordered([1,5,2,8]))
-print(are_ordered([]))
+
+
+
+
+
+
+
+
+
+
+def test_returns_false_if_not_numbers():
+    assert are_ordered([]) == False
+def test_returns_true_if_numbers_in_ascending_order():
+    assert are_ordered([3,4,5,6,7]) == True
+def test_returns_false_if_numbers_not_in_ascending_order():
+    assert are_ordered([7,6,5,4,3]) == False
